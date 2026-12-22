@@ -3,7 +3,7 @@
 <titleStmt><title>Revisió: Ms. 5. Bíblia sacra llatina</title></titleStmt>
 <publicationStmt><p>Fitxer de revisió intern (format per camps). No publicar.</p></publicationStmt>
 <sourceDesc><bibl>Jaume de Puig, Sadurní Martí, Elisa Varela, <title>Catàleg dels manuscrits de la catedral de Girona. Volum I: Mss. 1-20</title>, Barcelona, IEC – Ateneu Universitari Sant Pacià 2024.</bibl></sourceDesc>
-</fileDesc><xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData></teiHeader>
+</fileDesc><xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#"/></xenoData><xenoData/></teiHeader>
 <text><body>
 <div type="registre" xml:id="ACG-Ms-5" n="Ms. 5">
 <head>Ms. 5. Bíblia sacra llatina</head>
@@ -839,7 +839,7 @@
 <div type="camp" n="IV.6"><head>6. Notes</head><p>Notes i manícules als f. 1va, 3rb, 4rb i va, 5va, 7rb-10vb, 12va, 14rb, 15rab, 17ra, 43ra, 53rb, 54va, 73rb, 75va, 78rb, 79rb, 106rb, 182rb-183vb, 188rb, 192rb, 201va, 202va, 204ra, 208va, 209va, 222va,</p></div>
 <div type="camp" n="IV.9"><head>9. Copistes</head><p>Copista únic.</p></div>
 <div type="camp" n="IV.10"><head>10. Revisions i correccions</head><p>Revisions i correccions als f. 3vb, 5va, 13rb, 18vb, 74va, 77rb, 82rb, 100rb, 101va</p></div>
-<div type="camp" n="IV.11"><head n="Antigues signatures: " type="valor">11. Antigues signatures</head><p>Ant2 1; Morera 5; Bohigas 5.</p></div>
+<div type="camp" n="IV.11"><head n="Antigues signatures: " type="valor">11. Antigues signatures</head><p>Ant2 1</p><p>|| Morera 5</p><p>|| Bohigas 5.</p></div>
 <div type="camp" n="IV.12"><head>12. Notícies històriques</head><p>Notícies històriques. Si el ms. és la Bíblia trobada en la visita del 1512 en el sisè escon, hauria estat regalada a la catedral pel bisbe <persName key="pers-boil@ACG-Ms-5">Boïl</persName>.<note place="foot" n="288"><hi rend="smallcaps">Batlle i Prats, </hi>p. 187, n. 72: «... Biblia quam mandat relligari et quam dominus episcopus secum portavit».</note></p></div>
 </div>
 <div type="seccio" n="V"><head>V. Conclusió</head>
